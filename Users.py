@@ -26,18 +26,3 @@ class User:
     def reset_login_attempts(self):
         self.login_attempts = 0
         print(f"Login Attempts has been reset: {self.login_attempts}")
-
-class Privileges:
-    def show_privileges(self,*privileges):
-        print(f"Access only to the Admin's are:")
-        for privilege in privileges:
-            print(f"-{privilege}")
-            
-class Admin(User):
-    def __init__(self,f_name,l_name,email,ph_num):
-        super().__init__(f_name,l_name,email,ph_num)
-        self.privilege = Privileges()
-
-
-        
-
