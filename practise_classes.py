@@ -30,3 +30,36 @@ print(f"Order 1 Total: Rs{Order_1}")
 
 Order_2 = calculate_order_total(2500,100,50,discount_pct=15)
 print(f"Order 2 Toatl: Rs{Order_2}")
+
+print("\n")
+
+# Warehouse inventory Tracker
+class WarehouseBay:
+    def __init__(self,bay_id,capacity,current_stock=0):
+        self.bay_id = bay_id
+        self.capacity = capacity
+        self.current_stock = current_stock
+
+    def add_crates(self,count):
+        self.count = count
+        if count + self.current_stock < self.capacity:
+            print(f"Added {count} crates. Current stock: {count}")
+
+        else:
+            print(f"Exceeds bay capacity! Available space: {self.capacity - self.current_stock}")
+        self.count = self.capacity - count
+
+    def dispatch_crates(self,count):
+        if count > self.current_stock:
+            print(f"Insufficient stock to dispatch!")
+        else:
+            print(f"Dispatched {count} crates. Remaining stock: {self.current_stock}")
+
+    def check_status(self):
+        print(f"Bay:{self.bay_id}|Stock:{self.current_stock}|Free Space: {self.current_stock}")
+
+bay = WarehouseBay('B-101',500)
+print(f"Bay: {bay.bay_id} initialized with the capacity {bay.capacity}")
+
+bay.add_crates(300)
+bay.add_crates(250)
