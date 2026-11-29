@@ -63,3 +63,13 @@ print(f"Bay: {bay.bay_id} initialized with the capacity {bay.capacity}")
 
 bay.add_crates(300)
 bay.add_crates(250)
+
+print("\n")
+
+# 4) Candidate scorecard cleaner 
+applicants = ['  rahul ', ' PRIYA', 'aman  ', 'SNEHA  ']
+verified_roster = {}
+value = False
+verified_roster['keys'] = value
+appli = []
+# for applicant in applicants:

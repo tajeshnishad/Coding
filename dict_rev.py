@@ -64,3 +64,28 @@ for owner,no_plate in zip(owners,plate_numbers):
     vehicle_registry[owner.title()] = no_plate
 
 print(vehicle_registry)
+
+print("\n")
+
+# Prob 2) Student Roll Number Mapper
+students = ['amit', 'pooja', 'karan', 'neha']
+roll_ids = [1001, 1002, 1003, 1004]
+
+student_roster = {}
+for student,roll in zip(students,roll_ids):
+    student_roster[student.title()] = roll
+
+print(student_roster)
+
+print("\n")
+
+# 3)Toll Plaza Vehicle Frequency Counter
+toll_logs = ['car', 'bike', 'car', 'truck', 'car', 'bike', 'bus', 'truck']
+traffic_summary = {}
+for toll_log in toll_logs:
+    if toll_log in traffic_summary:
+        traffic_summary[toll_log] +=1
+    else:
+        traffic_summary[toll_log] = 1
+
+print(traffic_summary)
