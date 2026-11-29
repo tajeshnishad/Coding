@@ -89,3 +89,30 @@ for toll_log in toll_logs:
         traffic_summary[toll_log] = 1
 
 print(traffic_summary)
+
+print("\n")
+
+# prob 4) Inventry Batch Counter
+unpacked_parts = ['filter', 'spark_plug', 'filter', 'brake_pad', 'filter', 'spark_plug', 'oil_seal']
+
+parts_stock = {}
+for unpacked_part in unpacked_parts:
+    if unpacked_part not in parts_stock:
+        parts_stock[unpacked_part] = 1
+    else:
+        parts_stock[unpacked_part] += 1
+
+print(parts_stock)
+
+print("\n")
+
+# prob 5)Candidates Ballot Tally
+ballots = ['cand_A', 'cand_B', 'cand_A', 'cand_C', 'cand_B', 'cand_A', 'cand_B']
+vote_tally = {}
+for ballot in ballots:
+    if ballot not in vote_tally:
+        vote_tally[ballot] = 1
+    else:
+        vote_tally[ballot] +=1
+
+print(vote_tally)
