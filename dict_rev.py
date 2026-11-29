@@ -55,3 +55,12 @@ print(f"Total Bill: Rs{total_bill}")
 
 print("\n")
 
+# prob 1) Vehicle Plate Registry
+owners = ['rahul', 'priya', 'aman', 'sneha']
+plate_numbers = ['CG-04-1234', 'CG-19-5678', 'CG-07-9012', 'CG-24-3456']
+vehicle_registry = {}
+
+for owner,no_plate in zip(owners,plate_numbers):
+    vehicle_registry[owner.title()] = no_plate
+
+print(vehicle_registry)
