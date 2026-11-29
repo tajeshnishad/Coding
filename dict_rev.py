@@ -42,4 +42,16 @@ for name,values in scores.items():
 
 print(passed_student)
 
-4
+# 4) Grocery Bill Calculator
+price_catalog = {'apple': 30, 'banana': 10, 'milk': 50, 'bread': 40}
+customer_cart = {'apple': 3, 'milk': 2, 'bread': 1}
+
+total_bill = 0
+for item,quantitis in customer_cart.items():
+    if item in price_catalog:
+        print(f"{item}: {quantitis} X Rs{price_catalog[item]} = Rs{price_catalog[item]*quantitis}")
+        total_bill += int(price_catalog[item]*quantitis)
+print(f"Total Bill: Rs{total_bill}")
+
+print("\n")
+
