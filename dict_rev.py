@@ -151,3 +151,20 @@ for course,student in zip(courses,students):
         course_roster[course].append(student)
 
 print(course_roster)
+
+print("\n")
+
+# problrm 3) Vehicle sservice Depot Organiser
+services = ['Oil Change', 'Brake Service', 'Oil Change', 'General Inspection', 'Brake Service', 'Oil Change']
+customers = ['Rahul', 'Priya', 'Aman', 'Sneha', 'Vikram', 'Neha']
+
+servise_roster = {}
+
+for service,customer in zip(services,customers):
+    if service not in servise_roster:
+        servise_roster[service] = [customer]
+
+    else:
+        servise_roster[service].append(customer)
+
+print(servise_roster)
