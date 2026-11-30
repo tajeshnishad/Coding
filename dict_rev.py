@@ -168,3 +168,19 @@ for service,customer in zip(services,customers):
         servise_roster[service].append(customer)
 
 print(servise_roster)
+
+print("\n")
+
+# Problem) Dictionary Inversion
+lab_ips = {
+    'terminal-1': '192.168.1.10',
+    'terminal-2': '192.168.1.11',
+    'terminal-3': '192.168.1.12',
+    'admin-desk': '192.168.1.20'
+}
+
+lab_ips_1 ={}
+for key,value in lab_ips.items():
+    lab_ips_1[value] = key
+
+print(lab_ips_1)
