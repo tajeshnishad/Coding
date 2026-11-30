@@ -37,3 +37,15 @@ class Dice:
 
 dice_1 = Dice()
 dice_1.roll_dice()
+
+print("\n")
+
+# 9-14 Lootery
+lottery_pool = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 'A', 'B', 'C', 'D', 'E']
+randdom_lottery_tkt = []
+from random import choice
+while len(randdom_lottery_tkt) != 4:
+    rndom_lottery = choice(lottery_pool)
+    randdom_lottery_tkt.append(rndom_lottery)
+
+print(f"Any tkt matching these 4 numbers or letters wins a prize:{randdom_lottery_tkt}")
