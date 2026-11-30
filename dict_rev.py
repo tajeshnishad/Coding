@@ -116,3 +116,23 @@ for ballot in ballots:
         vote_tally[ballot] +=1
 
 print(vote_tally)
+
+print("\n")
+
+# Problem 1)Library Book Genre Organizer
+books = ['Dune', '1984', 'The Hobbit', 'Foundation', 'Brave New World']
+genres = ['Sci-Fi', 'Dystopian', 'Fantasy', 'Sci-Fi', 'Dystopian']
+
+genere_catalog = {}
+
+
+for genre,book in zip(genres,books):
+    if genre not in genere_catalog:
+        genere_catalog[genre] = [book]
+
+    else:
+        genere_catalog[genre].append(book)
+
+print(genere_catalog)
+
+print("\n")
