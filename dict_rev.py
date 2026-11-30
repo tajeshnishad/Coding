@@ -136,3 +136,18 @@ for genre,book in zip(genres,books):
 print(genere_catalog)
 
 print("\n")
+
+#Problem 2) Student Course Enrolment Organizer
+courses = ['Python', 'Networking', 'Python', 'Web Dev', 'Networking', 'Python']
+students = ['Aman', 'Priya', 'Rahul', 'Sneha', 'Vikram', 'Neha']
+
+course_roster = {}
+
+for course,student in zip(courses,students):
+    if course not in course_roster:
+        course_roster[course] = [student]
+
+    else:
+        course_roster[course].append(student)
+
+print(course_roster)
