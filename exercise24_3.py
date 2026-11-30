@@ -1,10 +1,39 @@
-# 9-13 Dice
 from random import randint
 class Die:
     def __init__(self,sides=6):
         self.sides = sides
 
     def roll_die(self):
-        Roll_die = randint(self.sides)
-        return Roll_die
+        print(f"Die has been rolled = {randint(1,self.sides)}")
 
+die_1 = Die()
+die_1.roll_die()
+
+die_2 = Die(10)
+die_2.roll_die()
+
+die_3 = Die(4)
+die_3.roll_die()
+
+die_4 = Die(20)
+die_4.roll_die()
+
+die_5 = Die(30)
+die_5.roll_die()
+
+die_6 = Die()
+die_6.roll_die()
+
+die_7 = Die(50)
+die_7.roll_die()
+
+from random import randint
+class Dice:
+    def __init__(self,sides=100):
+        self.sides = sides
+
+    def roll_dice(self):
+        print(f"Your dice has been rolled: {randint(1,self.sides)}")
+
+dice_1 = Dice()
+dice_1.roll_dice()
