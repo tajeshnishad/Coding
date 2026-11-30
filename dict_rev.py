@@ -184,3 +184,27 @@ for key,value in lab_ips.items():
     lab_ips_1[value] = key
 
 print(lab_ips_1)
+
+print("\n")
+
+# Problem) Inversion with Grouping
+vehicle_hubs = {
+    'CG-04-A1': 'Raipur',
+    'CG-07-B2': 'Bhilai',
+    'CG-19-C3': 'Kanker',
+    'CG-04-D4': 'Raipur',
+    'CG-07-E5': 'Bhilai',
+    'CG-19-F6': 'Kanker',
+    'CG-04-G7': 'Raipur'
+}
+
+hub_to_vehicles = {}
+for key,value in vehicle_hubs.items():
+    
+    if value not in hub_to_vehicles:
+        hub_to_vehicles[value] = [key]
+    
+    else:
+        hub_to_vehicles[value].append(key)
+        
+print(hub_to_vehicles)
