@@ -75,3 +75,23 @@ while not won:
         won = True
 
 print(f"Winning Ticket found!\nIt took {iteration} iterations to pull a winning ticket.")
+
+print("\n")
+
+# Problem) The sqcurity pin cracker
+from random import choice
+code_pool = [1, 2, 3, 4, 'A', 'B', 'C', 'D']
+user_code = ['C', 2, 'A']
+flag = False
+iteration = 0
+while flag is not True:
+    value = []
+    iteration += 1
+    while len(value) < 3:
+        item = choice(code_pool)
+        value.append(item)
+
+    if value == user_code:
+        flag = True
+        print(f"Access Granted\n"
+              f"Target code matched in {iteration} attempt.")
