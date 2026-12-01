@@ -49,3 +49,29 @@ while len(randdom_lottery_tkt) != 4:
     randdom_lottery_tkt.append(rndom_lottery)
 
 print(f"Any tkt matching these 4 numbers or letters wins a prize:{randdom_lottery_tkt}")
+
+print("\n")
+
+# 9-15)Lottery Analysis
+from random import choice
+
+lottery_pool = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 'A', 'B', 'C', 'D', 'E', 'T', 'N']
+my_ticket = [1, 'T', 5, 'N']
+
+iteration = 0
+won = False
+
+while not won:
+    iteration += 1
+    
+
+    value = []
+    while len(value) < 4:
+        item = choice(lottery_pool)
+        if item not in value:
+            value.append(item)
+            
+    if value == my_ticket:
+        won = True
+
+print(f"Winning Ticket found!\nIt took {iteration} iterations to pull a winning ticket.")
