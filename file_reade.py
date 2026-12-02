@@ -9,3 +9,6 @@ with open('pi_digit.txt') as pi_digit:
 
 with open('rough.txt') as rough:
     print(rough.read())
+
+with open('pi_digit.txt') as pd:
+    print(pd.read())

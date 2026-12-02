@@ -1,5 +1,2 @@
-applicants = ['  rahul ', ' PRIYA', 'aman  ', 'SNEHA  ']
-appli = []
-for applica in applicants:
-    appli.append(applica)
-print(appli)
+value = 22/7
+print(f"{value:.30f}")
