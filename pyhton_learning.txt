@@ -1,0 +1,9 @@
+1)Introduction to pyton 
+2)Loop's such as 'if'-'elif'-'while'-'do-while'-'if-if' 
+3)User's input 
+4)Functions 
+5)Dictionries 
+6)Classes 
+7)File accessing 
+8)Lists 
+9)Wokring with lists
