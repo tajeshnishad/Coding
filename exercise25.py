@@ -24,3 +24,12 @@ comments = path.read_text()
 lines = comments.splitlines()
 for line in lines:
     print(line.replace('python','C'))
+
+print("\n")
+
+# 10-3) Simpler Code
+from pathlib import Path
+path = Path('/Users/tajeshnishad/VS code/Coding/pyhton_learning.txt')
+commenst = path.read_text()
+for line_by in commenst.splitlines():
+    print(line_by)
