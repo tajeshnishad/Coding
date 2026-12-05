@@ -1,9 +1,9 @@
 1)Introduction to python
 2)Loop's such as 'if'-'elif'-'while'-'do-while'-'if-if' in python
-3)User's input in python
+3)User input in python
 4)Functions in python
 5)Dictionries in python
 6)Classes in python
 7)File accessing in python
-8)Lists in python
-9)Wokring with lists in python
+8)List's in python
+9)Wokring with list's in python
