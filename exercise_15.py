@@ -30,3 +30,25 @@ for line in lines:
         print(line.replace('loop','LOOP'))
     if 'list' in line.lower():
         print(line.replace('list','LIST'))
+
+print("\n")
+
+# 4) Number Aggregator From File
+from pathlib import Path
+path = Path('/Users/tajeshnishad/VS code/Coding/scores.txt')
+score = path.read_text().splitlines()
+print(score)
+sum = 0
+avgs = 0
+int_nums = []
+
+for numbers in score:
+    int_nums.append(float(numbers))
+
+for int_num in int_nums:
+    sum += int_num
+print(f"Total Sum:{sum}")
+
+for int_num in int_nums:
+    avgs = sum/len(int_nums)
+print(f"Average Score: {avgs:.2f}")

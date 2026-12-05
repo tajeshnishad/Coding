@@ -1,7 +1,8 @@
-from pathlib import Path
-path = Path("/Users/tajeshnishad/VS code/Coding/favourite_languages.txt")
-print(path.read_text())
-comment = path.read_text()
-word = comment.split()
-print(word)
-print(len(word))
+numbers = ['85.5', '90']
+sum = 0
+for number in numbers:
+    print(type(number))
+    value = float(number)
+    print(type(value))
+    sum += value
+    print(sum)
