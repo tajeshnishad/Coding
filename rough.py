@@ -1,11 +1,7 @@
-from decimal import Decimal,getcontext
-getcontext().prec = 1000000
-
-result = Decimal(22)/Decimal(7)
-print(result)
-
-from decimal import Decimal,getcontext
-getcontext().prec = 100
-
-results = Decimal(100)/Decimal(11)
-print(results)
+from pathlib import Path
+path = Path("/Users/tajeshnishad/VS code/Coding/favourite_languages.txt")
+print(path.read_text())
+comment = path.read_text()
+word = comment.split()
+print(word)
+print(len(word))
