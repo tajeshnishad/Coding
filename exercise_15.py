@@ -82,3 +82,31 @@ for line_f in lines_f:
         break
 
 print(f"Found on line number(s): {lines_found}")
+
+print("\n")
+
+# 6) Dynamic Multi-Pattern Replacer & Audit
+from pathlib import Path
+path = Path('/Users/tajeshnishad/VS code/Coding/pyhton_learning.txt')
+comments = path.read_text().splitlines()
+print(comments)
+replacements = {
+    'python': 'Python 3',
+    'Lists': 'Dynamic Arrays',
+    'Classes': 'Object Blueprints'
+}
+
+replacement = 0
+
+for comment in comments:
+    for keys,values in replacements.items():
+        if keys.lower() in comment.lower():
+            new_variales = comment.replace(keys,values)
+            replacement += 1
+            if keys.lower() in new_variales.lower():
+                brand_new = new_variales.replace(keys,values)
+                print(brand_new)
+            else:
+                print(new_variales)
+
+print(f"Total replacement of key-values are: {replacement}")
