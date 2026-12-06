@@ -1,8 +1,9 @@
-numbers = ['85.5', '90']
-sum = 0
-for number in numbers:
-    print(type(number))
-    value = float(number)
-    print(type(value))
-    sum += value
-    print(sum)
+from pathlib import Path
+path = Path('/Users/tajeshnishad/VS code/Coding/Pi_sample.txt')
+
+string = ''
+coomets = path.read_text().splitlines()
+for comnets in coomets:
+    string += comnets
+print(string)
+print(string.find('1428'))

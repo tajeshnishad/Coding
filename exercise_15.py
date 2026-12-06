@@ -52,3 +52,33 @@ print(f"Total Sum:{sum}")
 for int_num in int_nums:
     avgs = sum/len(int_nums)
 print(f"Average Score: {avgs:.2f}")
+
+print("\n")
+
+# 5) Continous sequence finder with line tracking
+from pathlib import Path
+path = Path('/Users/tajeshnishad/VS code/Coding/Pi_sample.txt')
+lines_f = path.read_text().splitlines()
+user_input = input("Enter Sequence to find: ")
+line_number = 0
+lines_found = []
+
+string = ''
+coomets = path.read_text().splitlines()
+
+for comnets in coomets:
+    string += comnets
+print(f"Sequence '{user_input}'found at character index: {string.find(user_input)}")
+
+for line_f in lines_f:
+
+    if user_input in line_f:
+        line_number += 1
+        lines_found.append(line_number)
+        continue
+
+    else:
+        print(f"Sequence {user_input} not found in the file ")
+        break
+
+print(f"Found on line number(s): {lines_found}")
