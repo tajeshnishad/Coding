@@ -1,9 +1,10 @@
 from pathlib import Path
-path = Path('/Users/tajeshnishad/VS code/Coding/Pi_sample.txt')
-
-string = ''
-coomets = path.read_text().splitlines()
-for comnets in coomets:
-    string += comnets
-print(string)
-print(string.find('1428'))
+path = Path("/Users/tajeshnishad/VS code/Coding/rough.txt")
+try:
+    comments = path.read_text(encoding='utf-8')
+except FileNotFoundError:
+    print("File is not present in these folder")
+else:
+    words = comments.split()
+    words_count = len(words)
+    print(words_count)
