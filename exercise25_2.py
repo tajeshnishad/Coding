@@ -94,3 +94,25 @@ print("\n")
 
 dogs = Path("/Users/tajeshnishad/VS code/Coding/dogesh.txt")
 access_file(dogs)
+
+print("\n")
+
+# 10-10) Common Words 
+from pathlib import Path
+
+def count_number_words(book):
+    try:
+        spliting_words = book.read_text(encoding='utf-8').lower().split()
+        
+    except FileNotFoundError:
+        print("File not found")
+    else:
+        word_find = input("Enter the word you want to find: ")
+        occourance = spliting_words.count(word_find)
+        print(f"Number of times these {word_find} ussed in file is: {occourance}")
+
+book = Path("/Users/tajeshnishad/VS code/Coding/pg42574.txt")
+count_number_words(book)
+
+alice = Path("/alice.txt/")
+count_number_words(alice)
