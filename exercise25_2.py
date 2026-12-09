@@ -15,30 +15,59 @@
 # print("\n")
 
 # 10-7 Addition Calculator
-answer = 0
-while True:
-    num_1 = input("Enter 'q' to Quit\nEnter the 1st number: ")
-    op = input("Enter the Operand for performing operation '+','-','/','*': ")
-    num_2 = input("Enter 'q' to Quit\nEnter the 2nd number: ")
+# answer = 0
+# while True:
+#     num_1 = input("Enter 'q' to Quit\nEnter the 1st number: ")
+#     op = input("Enter the Operand for performing operation '+','-','/','*': ")
+#     num_2 = input("Enter 'q' to Quit\nEnter the 2nd number: ")
+#     try:
+#         input_1 = int(num_1)
+#         input_2 = int(num_2)
+#     except (ValueError,ZeroDivisionError):
+#         pass
+
+#     if op == '+':
+#         answer = input_1 + input_2
+
+#     elif op == "-":
+#         answer = input_1 - input_2
+
+#     elif op == '/':
+#         answer = input_1 / input_2
+
+#     elif op == '*':
+#         answer = input_1 * input_2
+
+#     elif input_2 or input_1 or op == 'q':
+#         break
+
+#     print(answer)
+
+print("\n")
+
+# 10-8) Cats and Dogs 
+from pathlib import Path
+
+def access_file(path):
     try:
-        input_1 = int(num_1)
-        input_2 = int(num_2)
-    except ValueError and ZeroDivisionError:
-        pass
+        contents = path.read_text(encoding='utf-8')
+    except FileNotFoundError:
+        print(f"File {path} does not exit")
 
-    if op == '+':
-        answer = input_1 + input_2
+    else:
+        print(contents)
 
-    elif op == "-":
-        answer = input_1 - input_2
+cats = Path("/Users/tajeshnishad/VS code/Coding/cats.txt")
+cats.write_text('Siamese\nMaine Coon\nBengal')
+access_file(cats)
 
-    elif op == '/':
-        answer = input_1 / input_2
+print("\n")
 
-    elif op == '*':
-        answer = input_1 * input_2
+dogs = Path("/Users/tajeshnishad/VS code/Coding/dogs.txt")
+dogs.write_text("German Sepherd\nLabradog\nBeagle")
+access_file(dogs)
 
-    elif input_2 or input_1 or op == 'q':
-        break
+print("\n")
 
-    print(answer)
+path_t = Path("/Users/alice.txt")
+access_file(path_t)
