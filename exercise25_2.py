@@ -46,28 +46,51 @@
 print("\n")
 
 # 10-8) Cats and Dogs 
-from pathlib import Path
+# from pathlib import Path
 
+# def access_file(path):
+#     try:
+#         contents = path.read_text(encoding='utf-8')
+#     except FileNotFoundError:
+#         print(f"File {path} does not exit")
+
+#     else:
+#         print(contents)
+
+# cats = Path("/Users/tajeshnishad/VS code/Coding/cats.txt")
+# cats.write_text('Siamese\nMaine Coon\nBengal')
+# access_file(cats)
+
+# print("\n")
+
+# dogs = Path("/Users/tajeshnishad/VS code/Coding/dogs.txt")
+# dogs.write_text("German Sepherd\nLabradog\nBeagle")
+# access_file(dogs)
+
+# print("\n")
+
+# path_t = Path("/Users/alice.txt")
+# access_file(path_t)
+
+
+# print("\n")
+
+
+# 10-9) Silently Cats and Dogs 
+from pathlib import Path
 def access_file(path):
     try:
         contents = path.read_text(encoding='utf-8')
     except FileNotFoundError:
-        print(f"File {path} does not exit")
+        pass
 
     else:
         print(contents)
 
-cats = Path("/Users/tajeshnishad/VS code/Coding/cats.txt")
-cats.write_text('Siamese\nMaine Coon\nBengal')
+cats = Path("/Users/tajeshnishad/VS code/Coding/billa.txt")
 access_file(cats)
 
 print("\n")
 
-dogs = Path("/Users/tajeshnishad/VS code/Coding/dogs.txt")
-dogs.write_text("German Sepherd\nLabradog\nBeagle")
+dogs = Path("/Users/tajeshnishad/VS code/Coding/dogesh.txt")
 access_file(dogs)
-
-print("\n")
-
-path_t = Path("/Users/alice.txt")
-access_file(path_t)
