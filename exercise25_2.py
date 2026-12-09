@@ -1,79 +1,79 @@
 # # 10-6 Addition
-# input_1 = input("Enter the 1st number for addittion: ")
-# input_2 = input("Enter the 2nd number for addittion: ")
+input_1 = input("Enter the 1st number for addittion: ")
+input_2 = input("Enter the 2nd number for addittion: ")
 
-# try:
-#     num_1 = int(input_1)
-#     num_2 = int(input_2)
-# except ValueError:
-#     print(f"\nPlease try entering number.\nNumber and alphabet can't be added.\nThankyou")
+try:
+    num_1 = int(input_1)
+    num_2 = int(input_2)
+except ValueError:
+    print(f"\nPlease try entering number.\nNumber and alphabet can't be added.\nThankyou")
 
-# else:
-#     answer = num_1 + num_2
-#     print(answer)
+else:
+    answer = num_1 + num_2
+    print(answer)
 
-# print("\n")
+print("\n")
 
 # 10-7 Addition Calculator
-# answer = 0
-# while True:
-#     num_1 = input("Enter 'q' to Quit\nEnter the 1st number: ")
-#     op = input("Enter the Operand for performing operation '+','-','/','*': ")
-#     num_2 = input("Enter 'q' to Quit\nEnter the 2nd number: ")
-#     try:
-#         input_1 = int(num_1)
-#         input_2 = int(num_2)
-#     except (ValueError,ZeroDivisionError):
-#         pass
+answer = 0
+while True:
+    num_1 = input("Enter 'q' to Quit\nEnter the 1st number: ")
+    op = input("Enter the Operand for performing operation '+','-','/','*': ")
+    num_2 = input("Enter 'q' to Quit\nEnter the 2nd number: ")
+    try:
+        input_1 = int(num_1)
+        input_2 = int(num_2)
+    except (ValueError,ZeroDivisionError):
+        pass
 
-#     if op == '+':
-#         answer = input_1 + input_2
+    if op == '+':
+        answer = input_1 + input_2
 
-#     elif op == "-":
-#         answer = input_1 - input_2
+    elif op == "-":
+        answer = input_1 - input_2
 
-#     elif op == '/':
-#         answer = input_1 / input_2
+    elif op == '/':
+        answer = input_1 / input_2
 
-#     elif op == '*':
-#         answer = input_1 * input_2
+    elif op == '*':
+        answer = input_1 * input_2
 
-#     elif input_2 or input_1 or op == 'q':
-#         break
+    elif input_2 or input_1 or op == 'q':
+        break
 
-#     print(answer)
+    print(answer)
 
 print("\n")
 
 # 10-8) Cats and Dogs 
-# from pathlib import Path
+from pathlib import Path
 
-# def access_file(path):
-#     try:
-#         contents = path.read_text(encoding='utf-8')
-#     except FileNotFoundError:
-#         print(f"File {path} does not exit")
+def access_file(path):
+    try:
+        contents = path.read_text(encoding='utf-8')
+    except FileNotFoundError:
+        print(f"File {path} does not exit")
 
-#     else:
-#         print(contents)
+    else:
+        print(contents)
 
-# cats = Path("/Users/tajeshnishad/VS code/Coding/cats.txt")
-# cats.write_text('Siamese\nMaine Coon\nBengal')
-# access_file(cats)
+cats = Path("/Users/tajeshnishad/VS code/Coding/cats.txt")
+cats.write_text('Siamese\nMaine Coon\nBengal')
+access_file(cats)
 
-# print("\n")
+print("\n")
 
-# dogs = Path("/Users/tajeshnishad/VS code/Coding/dogs.txt")
-# dogs.write_text("German Sepherd\nLabradog\nBeagle")
-# access_file(dogs)
+dogs = Path("/Users/tajeshnishad/VS code/Coding/dogs.txt")
+dogs.write_text("German Sepherd\nLabradog\nBeagle")
+access_file(dogs)
 
-# print("\n")
+print("\n")
 
-# path_t = Path("/Users/alice.txt")
-# access_file(path_t)
+path_t = Path("/Users/alice.txt")
+access_file(path_t)
 
 
-# print("\n")
+print("\n")
 
 
 # 10-9) Silently Cats and Dogs 
