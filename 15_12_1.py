@@ -64,20 +64,44 @@ print("\n")
 
 # print("\n")
 
-# 4)Simple User Card (Directionary)
+# # 4)Simple User Card (Directionary)
+# from pathlib import Path
+# import json
+
+# path = Path('dictionary.json')
+
+# name = input("Enter your name: ")
+# city = input("Enter your city: ")
+
+# dictionary = f"'name': {name.title()}, 'city': {city.title()}"
+
+# dictionary_j = json.dumps(dictionary)
+# path.write_text(dictionary_j)
+
+# dictionary_r = path.read_text()
+# dictionary_j_r = json.loads(dictionary_r)
+# print(dictionary_j_r)
+
+print("\n")
+
+# 5) Vehicle Spec Card
 from pathlib import Path
 import json
 
-path = Path('dictionary.json')
+path = Path("vehicle.json")
 
-name = input("Enter your name: ")
-city = input("Enter your city: ")
+v_model = input("Enter Vehicle model name: ")
+v_engine_cc = int(input("Enter Vehicle engine(cc): "))
 
-dictionary = f"'name': {name.title()}, 'city': {city.title()}"
+vehicle_card = {'Model': v_model.title(),
+                'Engine': v_engine_cc}
 
-dictionary_j = json.dumps(dictionary)
-path.write_text(dictionary_j)
 
-dictionary_r = path.read_text()
-dictionary_j_r = json.loads(dictionary_r)
-print(dictionary_j_r)
+vehicle_j = json.dumps(vehicle_card)
+path.write_text(vehicle_j)
+
+vehicle_r = path.read_text()
+vehicle_r_j = json.loads(vehicle_r)
+print(vehicle_r_j)
+print(f"Model of your car is: {vehicle_r_j['Model']}")
+print(f"Engine(cc) power is: {vehicle_r_j['Engine']}")
