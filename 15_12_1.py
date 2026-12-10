@@ -14,14 +14,50 @@
 print("\n")
 
 # 2) Lucky Number Storage
+# from pathlib import Path
+# import json
+
+# path = Path("lucky_number.json")
+# lucky_number = int(input("Enter your lucky number: "))
+# comments = json.dumps(lucky_number)
+# path.write_text(comments)
+
+# comments_reader = path.read_text()
+# lucky_ = json.loads(comments_reader)
+# print(lucky_ ,type(lucky_))
+
+# print("\n")
+
+# 3) Three Favourite Food(list)
+# approach 1
 from pathlib import Path
 import json
 
-path = Path("lucky_number.json")
-lucky_number = int(input("Enter your lucky number: "))
-comments = json.dumps(lucky_number)
+path = Path("fav_food.json")
+food = input("Enter your 3 favorite food'swith SPACE in btwn:\n")
+comments = json.dumps(food.split())
+path.write_text(comments.title())
+
+comments_read = path.read_text()
+print(json.loads(comments_read))
+
+# approach 2
+from pathlib import Path
+import json
+
+path = Path("fav_food.json")
+
+food =[]
+
+while True:
+    input_food = input(f"Enter any 3 fav food name: ")
+    food.append(input_food.title())
+    if len(food) == 3:
+        print(food)
+        break
+
+comments = json.dumps(food)
 path.write_text(comments)
 
-comments_reader = path.read_text()
-lucky_ = json.loads(comments_reader)
-print(lucky_ ,type(lucky_))
+comments_read = path.read_text()
+print(json.loads(comments_read))
