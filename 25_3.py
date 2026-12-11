@@ -40,26 +40,26 @@ fav_number(path)
 print("\n")
 
 # 10-13) User Dictionary
-# from pathlib import Path
-# import json
-# name = input("Enter your name: ")
-# phone_number = int(input("Enter your number: "))
-# city = input("Enter your city: ")
+from pathlib import Path
+import json
+name = input("Enter your name: ")
+phone_number = int(input("Enter your number: "))
+city = input("Enter your city: ")
 
-# user_dictionary = {"name": name.title(),
-#                    "Ph. Number": phone_number,
-#                    "city": city.title()}
+user_dictionary = {"name": name.title(),
+                   "Ph. Number": phone_number,
+                   "city": city.title()}
 
-# path =Path("user_dictionary.json")
+path =Path("user_dictionary.json")
 
-# comments = json.dumps(user_dictionary)
-# path.write_text(comments)
-# print("\n")
+comments = json.dumps(user_dictionary)
+path.write_text(comments)
+print("\n")
 
-# comments_re = path.read_text()
-# comments_re_j = json.loads(comments_re)
-# print(comments_re_j)
-# print(comments_re_j['name'])
+comments_re = path.read_text()
+comments_re_j = json.loads(comments_re)
+print(comments_re_j)
+print(comments_re_j['name'])
 
 print("\n")
 
