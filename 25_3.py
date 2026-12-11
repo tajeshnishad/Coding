@@ -40,23 +40,55 @@
 print("\n")
 
 # 10-13) User Dictionary
-from pathlib import Path
-import json
-name = input("Enter your name: ")
-phone_number = int(input("Enter your number: "))
-city = input("Enter your city: ")
+# from pathlib import Path
+# import json
+# name = input("Enter your name: ")
+# phone_number = int(input("Enter your number: "))
+# city = input("Enter your city: ")
 
-user_dictionary = {"name": name.title(),
-                   "Ph. Number": phone_number,
-                   "city": city.title()}
+# user_dictionary = {"name": name.title(),
+#                    "Ph. Number": phone_number,
+#                    "city": city.title()}
 
-path =Path("user_dictionary.json")
+# path =Path("user_dictionary.json")
 
-comments = json.dumps(user_dictionary)
-path.write_text(comments)
+# comments = json.dumps(user_dictionary)
+# path.write_text(comments)
+# print("\n")
+
+# comments_re = path.read_text()
+# comments_re_j = json.loads(comments_re)
+# print(comments_re_j)
+# print(comments_re_j['name'])
+
 print("\n")
 
-comments_re = path.read_text()
-comments_re_j = json.loads(comments_re)
-print(comments_re_j)
-print(comments_re_j['name'])
+# 10-14) Verify User 
+from pathlib import Path
+import json
+
+
+def verify_user(path):
+    if path.exists():
+        user__name_check = input("Please enter your username again to verify: ")
+        comments_r = path.read_text()
+        comments_r_j = json.loads(comments_r)
+        
+        if comments_r_j.lower() == user__name_check.strip().lower():
+            print(f"Welcome Back! {comments_r_j}")
+
+        else:
+            print(f"Sorry! Username didn't matched")
+            
+
+    else:
+        user_name = input("Please enter your user_name: ")
+        comment_w = json.dumps(user_name)
+        path.write_text(comment_w)
+        print(f"Please remember your {user_name}\nWhen you come back we wil ask to verify you.")
+
+path = Path("verfiy_user.json")
+verify_user(path)
+
+path_1 = Path("verify_user_1.json")
+verify_user(path_1)
