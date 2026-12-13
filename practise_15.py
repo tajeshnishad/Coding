@@ -213,3 +213,5 @@ def pantry_manager(path):
     path.write_text(json.dumps(pantry_data))
 
 pantry_manager(path)
+
+print("\n")
