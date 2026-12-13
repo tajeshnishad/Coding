@@ -104,18 +104,74 @@
 print("\n")
 
 # 2) Bike Trip Card
+# from pathlib import Path
+# import json
+
+# destination = input("Enter your Destination: ").strip().title()
+# distance_km = int(input("Enter distance in km: "))
+
+# bike_trip_card = {"destinamtion": destination,
+#                   "distance": distance_km}
+
+# path = Path("trip.json")
+
+# comments = json.dumps(bike_trip_card)
+# path.write_text(comments)
+
+# print(json.loads(path.read_text()))
+
+# print("\n")
+
+# 3) Multi-User Morning Run Tracker
+# from pathlib import Path
+# import json
+
+# path = Path("multi_mor_tracer.json")
+
+
+# def mutli_user(path):
+#     if path.exists():
+#         read_path = json.loads(path.read_text()) #dictionary
+#         user_name = input("Enter your user name: ") #key
+#         if user_name in read_path: #key in dic.
+#             km_run = int(input("Enter km's ran today and enter 'q' to stop: "))
+#             read_path[user_name].append(km_run)
+            
+#         else:
+#             km_run = int(input("Enter km's run in 1 day: "))
+
+#     else:
+#         user_name = input("Enter your user name: ")
+#         km_run = int(input("Enter km's run in 1 day: "))
+#         user_tracker = {user_name:km_run}
+#         user_tracker[user_name]=[km_run]
+#         path.write_text(json.dumps(user_tracker))
+
+# mutli_user(path)
+
+print("\n")
+# 3.1) Subject wise study hours tracker
 from pathlib import Path
 import json
 
-destination = input("Enter your Destination: ").strip().title()
-distance_km = int(input("Enter distance in km: "))
+path = Path("study_log.json")
 
-bike_trip_card = {"destinamtion": destination,
-                  "distance": distance_km}
+def user_studies_log(path):
+    if path.exists():
+        data_log = json.loads(path.read_text())
 
-path = Path("trip.json")
+    else:
+        data_log = {}
 
-comments = json.dumps(bike_trip_card)
-path.write_text(comments)
+    user_name = input("Enter your user name: ").strip().title()
+    hr_studied = float(input("Enter the no. og hrs studied: "))
 
-print(json.loads(path.read_text()))
+    if user_name in data_log:
+        data_log[user_name].append(hr_studied)
+
+    else:
+        data_log[user_name] = [hr_studied]
+
+    path.write_text(json.dumps(data_log))
+
+user_studies_log(path)
