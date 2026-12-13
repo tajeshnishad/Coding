@@ -1,3 +1,6 @@
+from pathlib import Path
+import json
+
 # # 0)Adding to an existing JSON file
 # from pathlib import Path
 # import json
@@ -151,27 +154,62 @@ print("\n")
 
 print("\n")
 # 3.1) Subject wise study hours tracker
-from pathlib import Path
-import json
+# from pathlib import Path
+# import json
 
-path = Path("study_log.json")
+# path = Path("study_log.json")
 
-def user_studies_log(path):
+# def user_studies_log(path):
+#     if path.exists():
+#         data_log = json.loads(path.read_text())
+
+#     else:
+#         data_log = {}
+
+#     user_name = input("Enter your user name: ").strip().title()
+#     hr_studied = float(input("Enter the no. of hrs studied: "))
+
+#     if user_name in data_log:
+#         data_log[user_name].append(hr_studied)
+
+#     else:
+#         data_log[user_name] = [hr_studied]
+
+#     path.write_text(json.dumps(data_log))
+
+# user_studies_log(path)
+
+print("\n")
+
+# 4) Pantry Inventry manager 
+path = Path("pantry.json")
+
+def pantry_manager(path):
     if path.exists():
-        data_log = json.loads(path.read_text())
+        pantry_data = json.loads(path.read_text())
+    else:
+        pantry_data = {}
+
+    item = input("Enter the item name: ")
+
+    if item in pantry_data:
+        action = input(f"What action you want to perfor with {item} 'use/add': ").strip().lower()
+        if action == 'add':
+            add_quantity = int(input("Enter the quantity to 'add': "))
+            pantry_data[item] += add_quantity
+            
+        if action == 'use':
+            action_quantity = int(input("Enter the quantity to 'use': "))
+            if action_quantity > pantry_data[item]:
+                print("Warning quantity of these item is less.")
+            else:
+                pantry_data[item] -= action_quantity
+                
 
     else:
-        data_log = {}
+        quantity = int(input("Enter the quantity: "))
+        pantry_data[item] = quantity
 
-    user_name = input("Enter your user name: ").strip().title()
-    hr_studied = float(input("Enter the no. og hrs studied: "))
+    path.write_text(json.dumps(pantry_data))
 
-    if user_name in data_log:
-        data_log[user_name].append(hr_studied)
-
-    else:
-        data_log[user_name] = [hr_studied]
-
-    path.write_text(json.dumps(data_log))
-
-user_studies_log(path)
+pantry_manager(path)
